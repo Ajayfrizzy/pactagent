@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-FROM node:26.11.1-bookworm-slim@sha256:86f07bc9c5dce4578cf37e5a418b7bfc7f817cda25cde66e2b66e95ed86c4567 AS base
+FROM node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c AS base
 # Apply Debian security fixes released after the pinned Node image was built.
 RUN apt-get update \
     && apt-get install -y --no-install-recommends --only-upgrade perl-base \
